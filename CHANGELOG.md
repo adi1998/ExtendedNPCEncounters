@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Reduce Athena encounter difficulty in Tartarus.
+- Slightly reduce Athena encounter difficulty in Asphodel.
+
 ## [0.8.0] - 2026-11-26
 
 - Update for Zagreus' Journey 2.0.
