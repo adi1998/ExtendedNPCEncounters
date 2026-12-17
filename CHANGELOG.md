@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-17
+
 - Reduce Athena encounter difficulty in Tartarus.
 - Slightly reduce Athena encounter difficulty in Asphodel.
 
@@ -99,7 +101,8 @@
 
 - First version of the mod
 
-[unreleased]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.8.0...HEAD
+[unreleased]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.9.0...HEAD
+[0.9.0]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.8.0...0.9.0
 [0.8.0]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.7.1...0.8.0
 [0.7.1]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.7.0...0.7.1
 [0.7.0]: https://github.com/adi1998/ExtendedNPCEncounters/compare/0.6.5...0.7.0
